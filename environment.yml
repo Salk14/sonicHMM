@@ -1,0 +1,43 @@
+name: sonic_env
+
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+
+dependencies:
+  # Core language
+  - python=3.10
+
+  # Python packages used by the pipeline scripts
+  - biopython
+  - numpy
+  - pandas
+
+  # Sequence processing
+  - seqkit
+  - clustalo
+
+  # HMM-based search and alignment
+  - hmmer=3.4
+  - hhsuite=3.3.0
+
+  # Sequence search / clustering tools
+  - blast
+  - diamond
+  - mcl
+
+  # Orthology-related tool, optional but useful if SonicParanoid is part of the upstream workflow
+  - sonicparanoid
+
+  # Parallelization utilities
+  - parallel
+
+  # Download / utility tools
+  - wget
+  - aria2
+
+  # Python package manager
+  - pip
+  - pip:
+      - networkx

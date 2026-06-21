@@ -1,0 +1,37 @@
+# Logs
+logs/
+*.out
+*.err
+*.log
+
+# Results and iteration outputs
+results/
+iteration*/
+orthogroup_fastas/
+orthogroup_fastas_filtered/
+
+# Large bioinformatics files
+*.gz
+*.hmm
+*.aln
+*.res.tab
+*.domtblout
+*.tblout
+*.fa
+*.faa
+*.fasta
+
+# Temporary files
+tmp_*
+*.tmp
+*.stderr
+
+# Python
+__pycache__/
+*.pyc
+
+# Conda lock/export files
+environment.full-linux-lock.yml
+
+# System files
+.DS_Store
